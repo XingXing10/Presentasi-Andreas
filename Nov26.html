@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GT Jambi – YTD November 2026 | Enesis Group</title>
+  <title>ENESIS GROUP | GT JAMBI - YTD NOV 26</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter -->
@@ -17,12 +17,10 @@
       darkMode: 'class',
       theme: {
         extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
           colors: {
-            emeraldDeep: '#042f2e',
-            goldAccent: '#d4af37',
+            emeraldEnesis: '#10b981',
+            goldEnesis: '#f59e0b',
           },
         },
       },
@@ -31,33 +29,33 @@
   <style>
     body {
       font-family: 'Inter', sans-serif;
-      background: radial-gradient(circle at top right, #064e3b 0%, #090d11 42%, #030507 100%);
+      background: radial-gradient(circle at top right, #064e3b 0%, #090d11 45%, #030507 100%);
       color: #f8fafc;
       overflow-x: hidden;
     }
     .glass-card {
-      background: rgba(15, 23, 30, 0.72);
+      background: rgba(15, 23, 30, 0.75);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
     .glass-card-emerald {
-      background: linear-gradient(135deg, rgba(6, 78, 59, 0.38), rgba(15, 23, 30, 0.88));
-      border: 1px solid rgba(16, 185, 129, 0.32);
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.42), rgba(15, 23, 30, 0.9));
+      border: 1px solid rgba(16, 185, 129, 0.35);
     }
     .glass-card-gold {
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(15, 23, 30, 0.88));
-      border: 1px solid rgba(212, 175, 55, 0.35);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(15, 23, 30, 0.9));
+      border: 1px solid rgba(245, 158, 11, 0.38);
     }
     .slide {
       display: none;
-      animation: fadeSlideIn 0.35s ease forwards;
+      animation: fadeSlideIn 0.32s ease forwards;
     }
     .slide.active {
       display: block;
     }
     @keyframes fadeSlideIn {
-      from { opacity: 0; transform: translateY(12px); }
+      from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
     input[type="range"] {
@@ -71,39 +69,46 @@
 </head>
 <body class="min-h-screen flex flex-col justify-between antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
 
-  <!-- TOP NAVIGATION BAR -->
+  <!-- HEADER ATAS -->
   <header class="sticky top-0 z-50 glass-card border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <button onclick="goToSlide(0)" class="flex items-center gap-3 text-left group shrink-0">
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-lg shadow-emerald-900/50 border border-emerald-400/30 group-hover:scale-105 transition">
           <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
         </div>
-        <div class="hidden sm:block">
-          <div class="text-xs font-bold tracking-widest text-amber-400 uppercase leading-none">Enesis Group</div>
-          <div class="text-sm font-semibold text-white leading-tight">GT Jambi · YTD Nov 2026</div>
+        <div>
+          <div class="text-xs font-extrabold tracking-widest text-amber-400 uppercase leading-none">ENESIS GROUP</div>
+          <div class="text-xs sm:text-sm font-semibold text-white leading-tight">GT JAMBI - YTD NOV 26</div>
         </div>
       </button>
 
-      <!-- Section Quick Menu -->
-      <nav class="hidden lg:flex items-center gap-1.5 bg-black/30 p-1 rounded-xl border border-white/5">
-        <button onclick="goToSlide(1)" data-nav-group="sales" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">
-          Sales &amp; Matrix
-        </button>
-        <button onclick="goToSlide(4)" data-nav-group="fundamental" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">
-          Fundamental &amp; Market Work
-        </button>
-        <button onclick="goToSlide(7)" data-nav-group="loyalty" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">
-          Loyalty &amp; Outlet Hub
-        </button>
-        <button onclick="goToSlide(9)" data-nav-group="sog" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">
-          Expansion &amp; SOG 2027
-        </button>
-      </nav>
+      <!-- Quick Jump Navigation Dropdown & Buttons -->
+      <div class="flex items-center gap-2">
+        <div class="hidden xl:flex items-center gap-1 bg-black/35 p-1 rounded-xl border border-white/5">
+          <button onclick="goToSlide(1)" data-nav-group="sales" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">Sales &amp; Matrix</button>
+          <button onclick="goToSlide(4)" data-nav-group="fundamental" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">Fundamental &amp; Market Work</button>
+          <button onclick="goToSlide(7)" data-nav-group="loyalty" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">Loyalty Q4</button>
+          <button onclick="goToSlide(8)" data-nav-group="sog" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition">SOG 2027</button>
+        </div>
 
-      <div class="flex items-center gap-2 shrink-0">
-        <span id="slideCounter" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/25">
-          1 / 12
+        <select id="quickJumpSelect" onchange="goToSlide(Number(this.value))" aria-label="Quick Jump Slide" class="bg-black/50 border border-white/15 text-xs text-slate-200 rounded-xl px-2.5 py-2 focus:outline-none focus:border-emerald-400 cursor-pointer max-w-[160px] sm:max-w-[220px]">
+          <option value="0">1. Cover</option>
+          <option value="1">2. Sales Performance (SO)</option>
+          <option value="2">3. OA Performance</option>
+          <option value="3">4. Matrix SO &amp; OA (MTD/YTD)</option>
+          <option value="4">5. Market Work &amp; Distrik</option>
+          <option value="5">6. Fundamental &amp; Score Card</option>
+          <option value="6">7. PJP Refreshment</option>
+          <option value="7">8. Loyalty Q4 Evaluation</option>
+          <option value="8">9. Plan Improvement &amp; Expansion</option>
+          <option value="9">10. SOG 2027 &amp; Kalkulator</option>
+          <option value="10">11. Closing &amp; Contact</option>
+        </select>
+
+        <span id="slideCounter" class="hidden sm:inline-block text-xs font-bold px-2.5 py-1.5 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/25">
+          1 / 11
         </span>
+
         <button onclick="toggleFullscreen()" title="Fullscreen" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white border border-white/10 transition">
           <i data-lucide="maximize" class="w-4 h-4"></i>
         </button>
@@ -111,12 +116,12 @@
     </div>
     <!-- Progress Bar -->
     <div class="w-full h-1 bg-white/5">
-      <div id="progressBar" class="h-full bg-gradient-to-r from-emerald-500 via-teal-400 to-amber-400 transition-all duration-300" style="width: 8.33%"></div>
+      <div id="progressBar" class="h-full bg-gradient-to-r from-emerald-500 via-teal-400 to-amber-400 transition-all duration-300" style="width: 9.09%"></div>
     </div>
   </header>
 
   <!-- MAIN SLIDE CONTAINER -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-9 flex flex-col justify-center">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex flex-col justify-center">
 
     <!-- ==================== SLIDE 1: COVER ==================== -->
     <section class="slide active" data-index="0" data-group="cover">
@@ -131,28 +136,24 @@
           </div>
 
           <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
-            GT JAMBI — <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-amber-300">YTD NOVEMBER 2026</span>
+            JAMBI GT - <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-amber-400">YTD NOVEMBER 2026</span>
           </h1>
-          <p class="text-lg sm:text-xl font-semibold text-emerald-300 tracking-wide mt-2">
-            SALES, MATRIX &amp; SOG 2027
-          </p>
-
           <p class="mt-4 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-            Laporan performa eksekutif General Trade Provinsi Jambi lengkap dengan data angka penjualan, evaluasi fundamental SLD, efektivitas program Loyalty, serta kalkulator ekspansi **SOG 2027**.
+            Presentasi interaktif lengkap yang merangkum performa <strong>Sell-Out</strong>, <strong>Outlet Active</strong>, <strong>Matrix Brand</strong>, <strong>Score Card Fundamental SLD</strong>, evaluasi <strong>Loyalty Q4</strong>, serta proyeksi <strong>SOG 2027</strong>.
           </p>
 
-          <div class="mt-8 flex flex-wrap items-center gap-3 text-sm text-slate-300">
-            <div class="flex items-center gap-2.5 bg-black/35 px-4 py-2 rounded-xl border border-white/10">
+          <div class="mt-7 flex flex-wrap items-center gap-3 text-sm text-slate-300">
+            <div class="flex items-center gap-2.5 bg-black/40 px-4 py-2 rounded-xl border border-white/10">
               <i data-lucide="user-check" class="w-4 h-4 text-emerald-400"></i>
-              <span>Presenter: <strong class="text-white">Andreas Louis</strong> (Area Manager Jambi)</span>
+              <span>Presenter: <strong class="text-white">Andreas Louis</strong></span>
             </div>
-            <div class="flex items-center gap-2.5 bg-black/35 px-4 py-2 rounded-xl border border-white/10">
-              <i data-lucide="users" class="w-4 h-4 text-amber-400"></i>
-              <span>Team Leader: <strong class="text-white">Firdaus &amp; Anggi</strong></span>
+            <div class="flex items-center gap-2.5 bg-black/40 px-4 py-2 rounded-xl border border-white/10">
+              <i data-lucide="building-2" class="w-4 h-4 text-amber-400"></i>
+              <span>PT Marketama Indah</span>
             </div>
           </div>
 
-          <!-- Quick Links to 4 Main Sections -->
+          <!-- 4 Tombol Navigasi Cepat -->
           <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             <button onclick="goToSlide(1)" class="group text-left p-4 rounded-2xl bg-white/5 hover:bg-emerald-500/15 border border-white/10 hover:border-emerald-400/40 transition">
               <div class="flex items-center justify-between mb-2">
@@ -160,7 +161,7 @@
                 <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500 group-hover:text-emerald-300 transition"></i>
               </div>
               <div class="text-sm font-bold text-white">Sales &amp; Matrix</div>
-              <div class="text-xs text-slate-400 mt-0.5">SO 137%, OA 96%, Heatmap</div>
+              <div class="text-xs text-slate-400 mt-0.5">SO 137% · OA 96% · Heatmap</div>
             </button>
 
             <button onclick="goToSlide(4)" class="group text-left p-4 rounded-2xl bg-white/5 hover:bg-emerald-500/15 border border-white/10 hover:border-emerald-400/40 transition">
@@ -169,7 +170,7 @@
                 <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500 group-hover:text-teal-300 transition"></i>
               </div>
               <div class="text-sm font-bold text-white">Fundamental &amp; Market Work</div>
-              <div class="text-xs text-slate-400 mt-0.5">Score Card 92 &amp; PJP</div>
+              <div class="text-xs text-slate-400 mt-0.5">Score Card 92/100 · PJP</div>
             </button>
 
             <button onclick="goToSlide(7)" class="group text-left p-4 rounded-2xl bg-white/5 hover:bg-amber-500/15 border border-white/10 hover:border-amber-400/40 transition">
@@ -177,35 +178,34 @@
                 <i data-lucide="award" class="w-5 h-5 text-amber-400"></i>
                 <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500 group-hover:text-amber-300 transition"></i>
               </div>
-              <div class="text-sm font-bold text-white">Loyalty &amp; Outlet Hub</div>
-              <div class="text-xs text-slate-400 mt-0.5">Hit Rate 74% (31/41 Toko)</div>
+              <div class="text-sm font-bold text-white">Loyalty Q4</div>
+              <div class="text-xs text-slate-400 mt-0.5">30/41 Toko (73%) Berpeluang</div>
             </button>
 
             <button onclick="goToSlide(9)" class="group text-left p-4 rounded-2xl bg-white/5 hover:bg-amber-500/15 border border-white/10 hover:border-amber-400/40 transition">
               <div class="flex items-center justify-between mb-2">
-                <i data-lucide="compass" class="w-5 h-5 text-emerald-300"></i>
+                <i data-lucide="calculator" class="w-5 h-5 text-emerald-300"></i>
                 <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500 group-hover:text-emerald-200 transition"></i>
               </div>
               <div class="text-sm font-bold text-white">SOG 2027</div>
-              <div class="text-xs text-slate-400 mt-0.5">72 Outlet Hub · Rp 4,32 M/thn</div>
+              <div class="text-xs text-slate-400 mt-0.5">72 Outlet Hub · Kalkulator</div>
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 2: SALES PERFORMANCE (SO) ==================== -->
+    <!-- ==================== SLIDE 2: SALES PERFORMANCE (SELL-OUT) ==================== -->
     <section class="slide" data-index="1" data-group="sales">
-      <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div class="mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
           <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">01 · Sales &amp; Matrix</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Sales Performance (SO) YTD Nov 26</h2>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Sales Performance (Sell-Out) YTD Nov 26</h2>
         </div>
-        <!-- Interactive Brand Filter -->
         <div class="inline-flex bg-black/40 p-1 rounded-xl border border-white/10">
-          <button onclick="filterSalesBrands('all')" id="btnBrandAll" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 transition">Semua</button>
-          <button onclick="filterSalesBrands('core')" id="btnBrandCore" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Core Brand (Growth)</button>
-          <button onclick="filterSalesBrands('minus')" id="btnBrandMinus" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Underperform (Minus)</button>
+          <button onclick="filterSalesTable('all')" id="btnSoAll" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 transition">Semua (8)</button>
+          <button onclick="filterSalesTable('core')" id="btnSoCore" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Core Brand</button>
+          <button onclick="filterSalesTable('minus')" id="btnSoMinus" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Minus Growth</button>
         </div>
       </div>
 
@@ -216,349 +216,331 @@
             <span>Ach MTD</span>
             <i data-lucide="calendar" class="w-4 h-4"></i>
           </div>
-          <div class="text-4xl sm:text-5xl font-black text-white mt-3">126<span class="text-2xl text-emerald-400">%</span></div>
-          <p class="text-xs text-slate-300 mt-2">Achievement bulan November 2026 All Area</p>
+          <div class="text-4xl sm:text-5xl font-black text-white mt-2">126<span class="text-2xl text-emerald-400">%</span></div>
+          <p class="text-xs text-slate-300 mt-1.5">Sell-Out bulan November 2026 All Area</p>
         </div>
-
         <div class="glass-card-emerald rounded-2xl p-6">
           <div class="flex items-center justify-between text-xs font-semibold text-emerald-300 uppercase tracking-wider">
             <span>Ach YTD</span>
             <i data-lucide="trophy" class="w-4 h-4"></i>
           </div>
-          <div class="text-4xl sm:text-5xl font-black text-white mt-3">137<span class="text-2xl text-emerald-400">%</span></div>
-          <p class="text-xs text-slate-300 mt-2">Kumulatif YTD sangat kuat melampaui target</p>
+          <div class="text-4xl sm:text-5xl font-black text-white mt-2">137<span class="text-2xl text-emerald-400">%</span></div>
+          <p class="text-xs text-slate-300 mt-1.5">Kumulatif YTD melampaui target</p>
         </div>
-
         <div class="glass-card-gold rounded-2xl p-6">
           <div class="flex items-center justify-between text-xs font-semibold text-amber-300 uppercase tracking-wider">
             <span>Gr SP</span>
             <i data-lucide="trending-up" class="w-4 h-4"></i>
           </div>
-          <div class="text-4xl sm:text-5xl font-black text-amber-300 mt-3">+45<span class="text-2xl text-white">%</span></div>
-          <p class="text-xs text-slate-300 mt-2">Growth Sell-Out vs Same Period</p>
+          <div class="text-4xl sm:text-5xl font-black text-amber-300 mt-2">+45<span class="text-2xl text-white">%</span></div>
+          <p class="text-xs text-slate-300 mt-1.5">Growth Sell-Out vs Same Period</p>
         </div>
       </div>
 
-      <!-- Brand Breakdown Grid -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="salesBrandGrid"></div>
+      <!-- Tabel Brand SO -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[560px] text-sm">
+          <thead>
+            <tr class="border-b border-white/10 text-xs font-semibold text-slate-400 uppercase">
+              <th class="py-3 px-4 cursor-pointer hover:text-white" onclick="sortSalesTable()">Brand ↕</th>
+              <th class="py-3 px-4">Kategori</th>
+              <th class="py-3 px-4">Status YTD Nov 26</th>
+              <th class="py-3 px-4">Fokus Tindak Lanjut</th>
+            </tr>
+          </thead>
+          <tbody id="salesTableBody" class="divide-y divide-white/5"></tbody>
+        </table>
+      </div>
     </section>
 
-    <!-- ==================== SLIDE 3: OA PERFORMANCE ==================== -->
+    <!-- ==================== SLIDE 3: OA PERFORMANCE (OUTLET ACTIVE) ==================== -->
     <section class="slide" data-index="2" data-group="sales">
-      <div class="mb-6">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">01 · Sales &amp; Matrix</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">OA Performance YTD Nov 26</h2>
-        <p class="text-sm text-slate-400 mt-1">Ringkasan pencapaian Outlet Active (OA) All Area dan perbandingan terhadap target 100%.</p>
+      <div class="mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">01 · Sales &amp; Matrix</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">OA Performance (Outlet Active) YTD Nov 26</h2>
+        </div>
+        <div class="inline-flex bg-black/40 p-1 rounded-xl border border-white/10">
+          <button onclick="filterOaTable('all')" id="btnOaAll" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 transition">Semua (9)</button>
+          <button onclick="filterOaTable('core')" id="btnOaCore" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Core Brand</button>
+          <button onclick="filterOaTable('minus')" id="btnOaMinus" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Minus Growth</button>
+        </div>
       </div>
 
       <!-- KPI Cards -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
-        <div class="glass-card rounded-2xl p-6 border-l-4 border-l-amber-400">
+        <div class="glass-card rounded-2xl p-5 border-l-4 border-l-amber-400">
           <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Ach MTD</div>
-          <div class="text-4xl font-black text-white mt-2">90<span class="text-2xl text-amber-300">%</span></div>
-          <p class="text-xs text-amber-200/80 mt-2">Gap -10% vs target bulan berjalan</p>
+          <div class="text-4xl font-black text-white mt-1.5">90<span class="text-2xl text-amber-300">%</span></div>
+          <p class="text-xs text-amber-200/80 mt-1">Gap -10% vs target MTD</p>
         </div>
-
-        <div class="glass-card rounded-2xl p-6 border-l-4 border-l-emerald-400">
+        <div class="glass-card rounded-2xl p-5 border-l-4 border-l-emerald-400">
           <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Ach YTD</div>
-          <div class="text-4xl font-black text-white mt-2">96<span class="text-2xl text-emerald-400">%</span></div>
-          <p class="text-xs text-emerald-200/80 mt-2">Gap -4% menuju target 100%</p>
+          <div class="text-4xl font-black text-white mt-1.5">96<span class="text-2xl text-emerald-400">%</span></div>
+          <p class="text-xs text-emerald-200/80 mt-1">Gap -4% menuju target 100%</p>
         </div>
-
-        <div class="glass-card-gold rounded-2xl p-6">
+        <div class="glass-card-gold rounded-2xl p-5">
           <div class="text-xs font-semibold text-amber-300 uppercase tracking-wider">Gr SP</div>
-          <div class="text-4xl font-black text-white mt-2">+3<span class="text-2xl text-amber-300">%</span></div>
-          <p class="text-xs text-slate-300 mt-2">Pertumbuhan OA positif vs periode sama</p>
+          <div class="text-4xl font-black text-white mt-1.5">+3<span class="text-2xl text-amber-300">%</span></div>
+          <p class="text-xs text-slate-300 mt-1">Pertumbuhan OA positif vs SP</p>
         </div>
       </div>
 
-      <!-- Visual Gap Bar -->
-      <div class="glass-card rounded-2xl p-5 mb-6">
-        <div class="flex items-center justify-between text-sm mb-2">
-          <span class="font-semibold text-white">Visual Gap Bar — Actual YTD OA vs Target</span>
-          <span class="font-bold text-emerald-300">96% / 100% <span class="text-xs text-rose-300 font-normal">(Gap 4%)</span></span>
-        </div>
-        <div class="w-full h-4 bg-white/10 rounded-full overflow-hidden p-0.5">
-          <div class="h-full bg-gradient-to-r from-emerald-500 via-teal-400 to-amber-300 rounded-full transition-all" style="width: 96%"></div>
-        </div>
+      <!-- Catatan Khusus Soffell -->
+      <div class="mb-5 p-3.5 rounded-xl bg-amber-500/10 border border-amber-400/35 text-xs sm:text-sm text-amber-200 flex items-center gap-3">
+        <i data-lucide="info" class="w-5 h-5 text-amber-400 shrink-0"></i>
+        <span><strong>Catatan Khusus:</strong> Brand <strong>Soffell</strong> belum mencapai target 100%, namun sudah mengalami <strong>growth positif vs Last Year (LY)</strong>.</span>
       </div>
 
-      <!-- Brands Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <div class="glass-card-emerald rounded-2xl p-6">
-          <div class="flex items-center gap-2.5 mb-4">
-            <div class="p-2 rounded-lg bg-emerald-500/20 text-emerald-300">
-              <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-            </div>
-            <div>
-              <h3 class="font-bold text-white">Core Brand (Achieve Target YTD &amp; Growth SP)</h3>
-              <p class="text-xs text-slate-300">Pilar utama distribusi aktif Jambi</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-sm font-semibold">Adem Sari</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-sm font-semibold">Kispray</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-sm font-semibold">ASCK</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/30 text-amber-200 text-sm font-semibold">Soffell*</span>
-          </div>
-          <div class="mt-4 p-3 rounded-xl bg-black/30 border border-amber-400/25 text-xs text-amber-200">
-            <strong>*Soffell:</strong> Belum capai target 100%, namun sudah mengalami <strong>growth positif vs Last Year (LY)</strong>.
-          </div>
-        </div>
-
-        <div class="glass-card rounded-2xl p-6 border border-rose-500/25">
-          <div class="flex items-center gap-2.5 mb-4">
-            <div class="p-2 rounded-lg bg-rose-500/20 text-rose-300">
-              <i data-lucide="alert-triangle" class="w-5 h-5"></i>
-            </div>
-            <div>
-              <h3 class="font-bold text-white">Brand Minus Growth OA</h3>
-              <p class="text-xs text-slate-400">Prioritas pemulihan penetrasi &amp; mix faktur</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/15 border border-rose-400/30 text-rose-200 text-sm font-semibold">Plossa</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/15 border border-rose-400/30 text-rose-200 text-sm font-semibold">Vegeta</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/15 border border-rose-400/30 text-rose-200 text-sm font-semibold">Antis</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/15 border border-rose-400/30 text-rose-200 text-sm font-semibold">Force Magic</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/15 border border-rose-400/30 text-rose-200 text-sm font-semibold">Scrubber</span>
-          </div>
-        </div>
+      <!-- Tabel Brand OA -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[560px] text-sm">
+          <thead>
+            <tr class="border-b border-white/10 text-xs font-semibold text-slate-400 uppercase">
+              <th class="py-3 px-4">Brand</th>
+              <th class="py-3 px-4">Kelompok</th>
+              <th class="py-3 px-4">Status OA YTD Nov 26</th>
+              <th class="py-3 px-4">Catatan</th>
+            </tr>
+          </thead>
+          <tbody id="oaTableBody" class="divide-y divide-white/5"></tbody>
+        </table>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 4: MATRIX SO & OA BY BRAND & WILAYAH ==================== -->
+    <!-- ==================== SLIDE 4: MATRIX SO & OA BY BRAND ==================== -->
     <section class="slide" data-index="3" data-group="sales">
-      <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div class="mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
           <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">01 · Sales &amp; Matrix</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Matrix SO &amp; OA by Brand &amp; Wilayah</h2>
-          <p class="text-sm text-slate-400 mt-1">Heatmap interaktif Brand vs Wilayah (Total Jambi, Jambi, Sarolangun, Muara Bungo, Kerinci).</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Matrix SO &amp; OA By Brand</h2>
+          <p class="text-sm text-slate-400 mt-1">Heatmap Matrix per Area: Jambi, Muara Bungo, Sarolangun, Kerinci, Total Jambi.</p>
         </div>
-        <div class="inline-flex bg-black/40 p-1 rounded-xl border border-white/10">
-          <button onclick="switchMatrixMode('MTD')" id="btnMatrixMTD" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition">MTD</button>
-          <button onclick="switchMatrixMode('YTD')" id="btnMatrixYTD" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">YTD</button>
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Toggle MTD / YTD -->
+          <div class="inline-flex bg-black/40 p-1 rounded-xl border border-white/10">
+            <button onclick="setMatrixPeriod('MTD')" id="btnMatMTD" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition">MTD</button>
+            <button onclick="setMatrixPeriod('YTD')" id="btnMatYTD" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">YTD</button>
+          </div>
+          <!-- Toggle SO / OA -->
+          <div class="inline-flex bg-black/40 p-1 rounded-xl border border-white/10">
+            <button onclick="setMatrixMetric('SO')" id="btnMatSO" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-slate-950 transition">SO</button>
+            <button onclick="setMatrixMetric('OA')" id="btnMatOA" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">OA</button>
+          </div>
         </div>
       </div>
 
-      <div class="glass-card rounded-2xl p-4 sm:p-6 overflow-x-auto mb-4">
+      <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto mb-4">
         <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-          <span id="matrixBadgeLabel" class="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-            Menampilkan Data: MTD Nov 2026
+          <span id="matrixTitleBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+            Heatmap: MTD — Sell-Out (SO)
           </span>
           <div class="flex items-center gap-4 text-xs text-slate-300">
             <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Tumbuh Baik</span>
-            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Flat / Recovering</span>
-            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>Minus Growth</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Netral / Moderat</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>Minus vs LY</span>
           </div>
         </div>
 
-        <table class="w-full text-left border-collapse min-w-[700px] text-sm">
+        <table class="w-full text-left border-collapse min-w-[680px] text-sm">
           <thead>
             <tr class="border-b border-white/10 text-xs font-semibold text-slate-400 uppercase tracking-wider">
               <th class="py-3 px-3">Brand</th>
-              <th class="py-3 px-3 text-center">Total Jambi</th>
               <th class="py-3 px-3 text-center">Jambi</th>
-              <th class="py-3 px-3 text-center">Sarolangun</th>
               <th class="py-3 px-3 text-center">Muara Bungo</th>
+              <th class="py-3 px-3 text-center">Sarolangun</th>
               <th class="py-3 px-3 text-center">Kerinci</th>
+              <th class="py-3 px-3 text-center bg-white/5 rounded-tr-xl">Total Jambi</th>
             </tr>
           </thead>
-          <tbody id="matrixTableBody" class="divide-y divide-white/5"></tbody>
+          <tbody id="matrixHeatmapBody" class="divide-y divide-white/5"></tbody>
         </table>
       </div>
 
-      <!-- Summary Notes SO & OA -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="glass-card rounded-2xl p-4 border-l-4 border-l-emerald-400 text-xs text-slate-300 leading-relaxed">
-          <strong class="text-emerald-300 block mb-1 uppercase tracking-wider">Catatan SO (Sell-Out)</strong>
-          <strong>Soffell, Plossa, Vegeta</strong> masih minus growth di <strong>Jambi dan Sarolangun</strong>. Secara total Jambi, <strong>Adem Sari, ASCK, dan Kispray</strong> tumbuh baik vs LY.
-        </div>
-        <div class="glass-card rounded-2xl p-4 border-l-4 border-l-amber-400 text-xs text-slate-300 leading-relaxed">
-          <strong class="text-amber-300 block mb-1 uppercase tracking-wider">Catatan OA (Outlet Active)</strong>
-          <strong>Soffell</strong> masih minus growth di <strong>Sarolangun dan Jambi</strong>. Secara total Jambi, <strong>Adem Sari, ASCK, Kispray, dan Soffell</strong> sudah tumbuh baik vs LY.
-        </div>
-      </div>
+      <div id="matrixNoteBox" class="glass-card rounded-2xl p-4 border-l-4 border-l-emerald-400 text-xs sm:text-sm text-slate-300 leading-relaxed"></div>
     </section>
 
-    <!-- ==================== SLIDE 5: MARKET WORK & PERFORMA TIM ==================== -->
+    <!-- ==================== SLIDE 5: MARKET WORK & DISTRIK ==================== -->
     <section class="slide" data-index="4" data-group="fundamental">
       <div class="mb-6">
         <span class="text-xs font-bold uppercase tracking-widest text-teal-400">02 · Fundamental &amp; Market Work</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Market Work &amp; Performa Tim</h2>
-        <p class="text-sm text-slate-400 mt-1">Total MTD dan YTD by District tumbuh positif, kecuali Kerinci yang perlu perbaikan EC/day.</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Market Work &amp; Distrik</h2>
+        <p class="text-sm text-slate-400 mt-1">Ringkasan performa 4 distrik Provinsi Jambi per YTD November 2026.</p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-        <div class="glass-card-emerald rounded-2xl p-6">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-base font-bold text-white">Jambi</span>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Positif</span>
-          </div>
-          <p class="text-xs text-slate-300 leading-relaxed">Total MTD &amp; YTD tumbuh positif. Fokus menjaga retensi outlet dan memperkecil transaksi &lt;25K.</p>
-        </div>
-
-        <div class="glass-card-emerald rounded-2xl p-6">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-base font-bold text-white">Muara Bungo</span>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Positif</span>
-          </div>
-          <p class="text-xs text-slate-300 leading-relaxed">Pertumbuhan positif konsisten dan menjadi salah satu motor ekspansi *second city*.</p>
-        </div>
-
-        <div class="glass-card-emerald rounded-2xl p-6">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-base font-bold text-white">Sarolangun</span>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Positif</span>
-          </div>
-          <p class="text-xs text-slate-300 leading-relaxed">Tumbuh positif secara total. Prioritas menekan transaksi &lt;25K di bawah 20%.</p>
-        </div>
-
-        <div class="glass-card rounded-2xl p-6 border border-rose-500/45 bg-rose-950/25">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-base font-bold text-white">Kerinci</span>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-400/30">Perlu Aksi</span>
-          </div>
-          <p class="text-xs text-slate-200 leading-relaxed">Memerlukan perbaikan khusus pada <strong>EC/day</strong> melalui intensifikasi *join visit* &amp; *coaching*.</p>
-        </div>
-      </div>
-
-      <!-- Team Leadership Monitoring -->
-      <div class="glass-card-gold rounded-2xl p-6 flex flex-col md:flex-row items-start md:items-center gap-5">
-        <div class="p-3.5 rounded-2xl bg-amber-400/15 text-amber-300 shrink-0">
-          <i data-lucide="users" class="w-7 h-7"></i>
-        </div>
-        <div class="flex-1">
-          <div class="text-xs font-bold text-amber-300 uppercase tracking-wider">Monitoring Tim Sales</div>
-          <h3 class="text-lg font-bold text-white mt-0.5">Firdaus &amp; Anggi — District Sales Team Leader</h3>
-          <p class="text-sm text-slate-300 mt-1.5 leading-relaxed">
-            Berperan aktif mengawal eksekusi harian, *market work*, serta menjaga ritme **closing 2026** di keempat distrik agar seluruh area **tetap landing positif**.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 6: FUNDAMENTAL & SCORE CARD ==================== -->
-    <section class="slide" data-index="5" data-group="fundamental">
-      <div class="mb-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-teal-400">02 · Fundamental &amp; Market Work</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Fundamental &amp; Score Card (By SLD)</h2>
-        </div>
-        <div class="inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-amber-400/15 border border-amber-400/40">
-          <span class="text-xs font-semibold text-amber-200 uppercase">Grand Total Score</span>
-          <span class="text-3xl font-black text-amber-300">92</span>
-          <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/25 text-emerald-300 text-xs font-bold">GOOD</span>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5">
-        <div class="glass-card-emerald rounded-2xl p-5 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-semibold text-emerald-300 uppercase">Sales (Business Result) — Sell-out</div>
-            <div class="text-sm text-slate-300 mt-1">Target: <strong class="text-white">6.900</strong> · Actual: <strong class="text-white">9.899</strong> · Ach: <strong class="text-emerald-300">143%</strong></div>
-          </div>
-          <div class="text-right">
-            <div class="text-xs text-slate-400 uppercase">Score</div>
-            <div class="text-3xl font-black text-white">60<span class="text-base text-slate-400">/60</span></div>
-          </div>
-        </div>
-
-        <div class="glass-card rounded-2xl p-5 border border-teal-500/30 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-semibold text-teal-300 uppercase">Fundamental (Business Proses) By SLD</div>
-            <div class="text-sm text-slate-300 mt-1">Total Bobot: <strong class="text-amber-300">79,5 / 100</strong></div>
-          </div>
-          <div class="text-right">
-            <div class="text-xs text-slate-400 uppercase">Score</div>
-            <div class="text-3xl font-black text-white">32<span class="text-base text-slate-400">/40</span></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Detailed Table -->
-      <div class="glass-card rounded-2xl p-4 overflow-x-auto mb-5">
-        <table class="w-full text-left border-collapse min-w-[650px] text-sm">
+      <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto mb-5">
+        <table class="w-full text-left border-collapse min-w-[620px] text-sm">
           <thead>
             <tr class="border-b border-white/10 text-xs font-semibold text-slate-400 uppercase">
-              <th class="py-2.5 px-4">Metric</th>
-              <th class="py-2.5 px-4 text-right">Target</th>
-              <th class="py-2.5 px-4 text-right">Actual</th>
-              <th class="py-2.5 px-4 text-right">Ach %</th>
-              <th class="py-2.5 px-4 text-right">Tgt Bobot</th>
-              <th class="py-2.5 px-4 text-right">Act Bobot</th>
+              <th class="py-3 px-4">Distrik</th>
+              <th class="py-3 px-4 text-center">Status MTD</th>
+              <th class="py-3 px-4 text-center">Status YTD</th>
+              <th class="py-3 px-4">Catatan Evaluasi &amp; Tindak Lanjut</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-white/5">
             <tr>
-              <td class="py-2.5 px-4 font-semibold text-white">PJP Comp</td>
-              <td class="py-2.5 px-4 text-right text-slate-300">290</td>
-              <td class="py-2.5 px-4 text-right text-white">260</td>
-              <td class="py-2.5 px-4 text-right text-amber-300 font-semibold">90%</td>
-              <td class="py-2.5 px-4 text-right text-slate-400">20</td>
-              <td class="py-2.5 px-4 text-right font-bold text-white">17,9</td>
+              <td class="py-3.5 px-4 font-bold text-white">Jambi</td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Positif</span></td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Positif</span></td>
+              <td class="py-3.5 px-4 text-slate-300">Tumbuh positif. Pertahankan momentum &amp; tekan transaksi &lt;25K.</td>
             </tr>
             <tr>
-              <td class="py-2.5 px-4 font-semibold text-white">OA</td>
-              <td class="py-2.5 px-4 text-right text-slate-300">220</td>
-              <td class="py-2.5 px-4 text-right text-white">285</td>
-              <td class="py-2.5 px-4 text-right text-emerald-400 font-semibold">130%</td>
-              <td class="py-2.5 px-4 text-right text-slate-400">20</td>
-              <td class="py-2.5 px-4 text-right font-bold text-emerald-400">20,0</td>
+              <td class="py-3.5 px-4 font-bold text-white">Muara Bungo</td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Positif</span></td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Positif</span></td>
+              <td class="py-3.5 px-4 text-slate-300">Tumbuh positif secara konsisten di area *second city*.</td>
             </tr>
             <tr>
-              <td class="py-2.5 px-4 font-semibold text-white">EC</td>
-              <td class="py-2.5 px-4 text-right text-slate-300">15</td>
-              <td class="py-2.5 px-4 text-right text-white">17</td>
-              <td class="py-2.5 px-4 text-right text-emerald-400 font-semibold">113%</td>
-              <td class="py-2.5 px-4 text-right text-slate-400">20</td>
-              <td class="py-2.5 px-4 text-right font-bold text-emerald-400">20,0</td>
+              <td class="py-3.5 px-4 font-bold text-white">Sarolangun</td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Positif</span></td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Positif</span></td>
+              <td class="py-3.5 px-4 text-slate-300">Tumbuh positif. Fokus turunkan outlet &lt;25K ke bawah 30%.</td>
             </tr>
-            <tr>
-              <td class="py-2.5 px-4 font-semibold text-white">Point</td>
-              <td class="py-2.5 px-4 text-right text-slate-300">50</td>
-              <td class="py-2.5 px-4 text-right text-white">41</td>
-              <td class="py-2.5 px-4 text-right text-amber-300 font-semibold">81%</td>
-              <td class="py-2.5 px-4 text-right text-slate-400">20</td>
-              <td class="py-2.5 px-4 text-right font-bold text-white">16,2</td>
-            </tr>
-            <tr class="bg-rose-500/20 border border-rose-500/50">
-              <td class="py-3 px-4 font-bold text-rose-200 flex items-center gap-2">
-                <i data-lucide="alert-octagon" class="w-4 h-4 text-rose-400"></i>
-                Drop Size (Prioritas Perbaikan)
-              </td>
-              <td class="py-3 px-4 text-right text-rose-100">4.154</td>
-              <td class="py-3 px-4 text-right font-bold text-rose-200">1.116</td>
-              <td class="py-3 px-4 text-right font-black text-rose-400">27%</td>
-              <td class="py-3 px-4 text-right text-rose-200">20</td>
-              <td class="py-3 px-4 text-right font-black text-rose-400">5,4</td>
+            <tr class="bg-rose-500/15">
+              <td class="py-3.5 px-4 font-bold text-rose-200">Kerinci</td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-500/25 text-rose-300 border border-rose-500/40">Perlu Perbaikan</span></td>
+              <td class="py-3.5 px-4 text-center"><span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-500/25 text-rose-300 border border-rose-500/40">Perlu Perbaikan</span></td>
+              <td class="py-3.5 px-4 text-rose-100"><strong>Perlu perbaikan khusus di EC/day</strong> melalui pendampingan lapangan.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <!-- Standard 2025 vs 2026 -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
-        <div class="glass-card rounded-xl p-3">
-          <div class="text-slate-400">Outlet / SLD Reguler</div>
-          <div class="text-white font-bold mt-1">300 <span class="text-emerald-400">→ 330 Outlet</span></div>
+      <div class="glass-card-emerald rounded-2xl p-5 flex items-center gap-4">
+        <div class="p-3 rounded-xl bg-emerald-500/20 text-emerald-300 shrink-0">
+          <i data-lucide="shield-check" class="w-6 h-6"></i>
         </div>
-        <div class="glass-card rounded-xl p-3">
-          <div class="text-slate-400">OA / salesman / bln</div>
-          <div class="text-white font-bold mt-1">255 <span class="text-emerald-400">→ 280 / 85%</span></div>
+        <p class="text-sm text-slate-200 leading-relaxed">
+          <strong>Catatan Penutup:</strong> YTD Nov overall bertumbuh dengan cukup baik vs LY, akan dipertahankan dan ditingkatkan sampai dengan <strong>closing 2026</strong> agar tetap landing positif.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: FUNDAMENTAL & SCORE CARD ==================== -->
+    <section class="slide" data-index="5" data-group="fundamental">
+      <div class="mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-400">02 · Fundamental &amp; Market Work</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">Fundamental &amp; Score Card</h2>
         </div>
-        <div class="glass-card rounded-xl p-3">
-          <div class="text-slate-400">EC / salesman / day</div>
-          <div class="text-white font-bold mt-1">18 <span class="text-emerald-400">→ 20</span></div>
+        <div class="inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-amber-400/15 border border-amber-400/40">
+          <span class="px-2 py-0.5 rounded bg-emerald-500/25 text-emerald-300 text-xs font-extrabold uppercase">PERFORMANCE: GOOD</span>
+          <span class="text-xs text-slate-300">Grand Total Score:</span>
+          <span class="text-2xl font-black text-amber-300">92 / 100</span>
         </div>
-        <div class="glass-card rounded-xl p-3">
-          <div class="text-slate-400">Point / salesman</div>
-          <div class="text-white font-bold mt-1">90 <span class="text-emerald-400">→ 90</span></div>
+      </div>
+
+      <!-- Tabel 1: Sales (Business Result) -->
+      <div class="glass-card-emerald rounded-2xl p-4 overflow-x-auto mb-4">
+        <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider mb-2">Tabel 1 · Sales (Business Result)</div>
+        <table class="w-full text-left border-collapse min-w-[540px] text-sm">
+          <thead>
+            <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+              <th class="py-2 px-3">Metrik</th>
+              <th class="py-2 px-3 text-right">Target</th>
+              <th class="py-2 px-3 text-right">Actual</th>
+              <th class="py-2 px-3 text-right">Ach %</th>
+              <th class="py-2 px-3 text-right">Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="py-2 px-3 font-bold text-white">Sell-out</td>
+              <td class="py-2 px-3 text-right text-slate-200">6.900</td>
+              <td class="py-2 px-3 text-right text-white font-semibold">9.899</td>
+              <td class="py-2 px-3 text-right text-emerald-400 font-bold">143%</td>
+              <td class="py-2 px-3 text-right text-amber-300 font-black">60 / 60</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tabel 2: Fundamental (Business Process) By SLD -->
+      <div class="glass-card rounded-2xl p-4 overflow-x-auto mb-4">
+        <div class="flex flex-wrap justify-between items-center gap-2 mb-2">
+          <div class="text-xs font-bold text-teal-300 uppercase tracking-wider">Tabel 2 · Fundamental (Business Process) By SLD</div>
+          <div class="text-xs text-slate-300">Bobot Total: <strong class="text-white">100</strong> · Actual Bobot: <strong class="text-amber-300">79,5</strong> · Score: <strong class="text-white">32 / 40</strong></div>
         </div>
-        <div class="glass-card rounded-xl p-3 border border-amber-400/30">
-          <div class="text-amber-300">Min Drop Size / outlet</div>
-          <div class="text-white font-bold mt-1">100K <span class="text-amber-300">→ 150K</span></div>
-        </div>
+        <table class="w-full text-left border-collapse min-w-[640px] text-sm">
+          <thead>
+            <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+              <th class="py-2 px-3">Productivity</th>
+              <th class="py-2 px-3 text-right">Target</th>
+              <th class="py-2 px-3 text-right">Actual</th>
+              <th class="py-2 px-3 text-right">Ach %</th>
+              <th class="py-2 px-3 text-right">Tgt Bobot</th>
+              <th class="py-2 px-3 text-right">Act Bobot</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5">
+            <tr>
+              <td class="py-2 px-3 font-semibold text-white">PJP Comp</td>
+              <td class="py-2 px-3 text-right text-slate-300">290</td>
+              <td class="py-2 px-3 text-right text-white">260</td>
+              <td class="py-2 px-3 text-right text-amber-300 font-semibold">90%</td>
+              <td class="py-2 px-3 text-right text-slate-400">20</td>
+              <td class="py-2 px-3 text-right font-semibold text-white">17,9</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3 font-semibold text-white">OA</td>
+              <td class="py-2 px-3 text-right text-slate-300">220</td>
+              <td class="py-2 px-3 text-right text-white">285</td>
+              <td class="py-2 px-3 text-right text-emerald-400 font-semibold">130%</td>
+              <td class="py-2 px-3 text-right text-slate-400">20</td>
+              <td class="py-2 px-3 text-right font-semibold text-emerald-400">20,0</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3 font-semibold text-white">EC</td>
+              <td class="py-2 px-3 text-right text-slate-300">15</td>
+              <td class="py-2 px-3 text-right text-white">17</td>
+              <td class="py-2 px-3 text-right text-emerald-400 font-semibold">113%</td>
+              <td class="py-2 px-3 text-right text-slate-400">20</td>
+              <td class="py-2 px-3 text-right font-semibold text-emerald-400">20,0</td>
+            </tr>
+            <tr>
+              <td class="py-2 px-3 font-semibold text-white">Point</td>
+              <td class="py-2 px-3 text-right text-slate-300">50</td>
+              <td class="py-2 px-3 text-right text-white">41</td>
+              <td class="py-2 px-3 text-right text-amber-300 font-semibold">81%</td>
+              <td class="py-2 px-3 text-right text-slate-400">20</td>
+              <td class="py-2 px-3 text-right font-semibold text-white">16,2</td>
+            </tr>
+            <tr class="bg-rose-500/20 border border-rose-500/50">
+              <td class="py-2.5 px-3 font-bold text-rose-200 flex items-center gap-2">
+                <i data-lucide="alert-octagon" class="w-4 h-4 text-rose-400"></i>
+                Drop Size (Titik Lemah Utama!)
+              </td>
+              <td class="py-2.5 px-3 text-right text-rose-100">4.154</td>
+              <td class="py-2.5 px-3 text-right font-bold text-rose-200">1.116</td>
+              <td class="py-2.5 px-3 text-right font-black text-rose-400">27%</td>
+              <td class="py-2.5 px-3 text-right text-rose-200">20</td>
+              <td class="py-2.5 px-3 text-right font-black text-rose-400">5,4</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tabel 3: Standar KPI 2025 vs 2026 -->
+      <div class="glass-card rounded-2xl p-4 overflow-x-auto">
+        <div class="text-xs font-bold text-amber-300 uppercase tracking-wider mb-2">Tabel 3 · Standar KPI 2025 vs 2026</div>
+        <table class="w-full text-left border-collapse min-w-[540px] text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+              <th class="py-2 px-3">Indikator</th>
+              <th class="py-2 px-3 text-center">2025</th>
+              <th class="py-2 px-3 text-center">→</th>
+              <th class="py-2 px-3 text-center text-emerald-300">2026</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5">
+            <tr><td class="py-1.5 px-3 text-white font-medium">Outlet per SLD</td><td class="py-1.5 px-3 text-center text-slate-300">300</td><td class="py-1.5 px-3 text-center text-slate-500">→</td><td class="py-1.5 px-3 text-center text-emerald-300 font-bold">330 Outlet</td></tr>
+            <tr><td class="py-1.5 px-3 text-white font-medium">OA per salesman/bln</td><td class="py-1.5 px-3 text-center text-slate-300">255</td><td class="py-1.5 px-3 text-center text-slate-500">→</td><td class="py-1.5 px-3 text-center text-emerald-300 font-bold">280 (85%)</td></tr>
+            <tr><td class="py-1.5 px-3 text-white font-medium">EC per day</td><td class="py-1.5 px-3 text-center text-slate-300">18</td><td class="py-1.5 px-3 text-center text-slate-500">→</td><td class="py-1.5 px-3 text-center text-emerald-300 font-bold">20</td></tr>
+            <tr><td class="py-1.5 px-3 text-white font-medium">Point per salesman</td><td class="py-1.5 px-3 text-center text-slate-300">90</td><td class="py-1.5 px-3 text-center text-slate-500">→</td><td class="py-1.5 px-3 text-center text-emerald-300 font-bold">90</td></tr>
+            <tr><td class="py-1.5 px-3 text-white font-medium">Minimal Drop Size/outlet</td><td class="py-1.5 px-3 text-center text-slate-300">100K</td><td class="py-1.5 px-3 text-center text-slate-500">→</td><td class="py-1.5 px-3 text-center text-amber-300 font-bold">150K</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -567,282 +549,235 @@
       <div class="mb-6">
         <span class="text-xs font-bold uppercase tracking-widest text-teal-400">02 · Fundamental &amp; Market Work</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">PJP Refreshment</h2>
-        <p class="text-sm text-slate-400 mt-1">Progress periode Oktober cukup baik. Fokus pergeseran drop size menuju target ideal 2026.</p>
+        <p class="text-sm text-slate-400 mt-1">Progress November berjalan cukup baik; fokus menekan transaksi &lt;25 Ribu dan evaluasi drop size &lt;50K.</p>
       </div>
 
-      <!-- Visual Funnel Drop Size Shift -->
-      <div class="glass-card rounded-2xl p-6 mb-5">
-        <div class="text-xs font-bold text-amber-300 uppercase tracking-wider mb-4">Visual Funnel Pergeseran Drop Size</div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 items-center">
-          <div class="p-4 rounded-2xl bg-rose-500/15 border border-rose-500/30 text-center">
-            <div class="text-xs font-bold text-rose-300 uppercase">Tahap 1 · Tekan</div>
-            <div class="text-2xl font-black text-white mt-1">&lt; Rp 25K</div>
-            <div class="text-xs text-slate-300 mt-1">Jambi &lt;10% · Sarolangun &lt;20%</div>
-          </div>
-          <div class="p-4 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-center">
-            <div class="text-xs font-bold text-amber-300 uppercase">Tahap 2 · Evaluasi MHS</div>
-            <div class="text-2xl font-black text-white mt-1">&lt; Rp 50K</div>
-            <div class="text-xs text-slate-300 mt-1">Koreksi penurunan sejak Agustus</div>
-          </div>
-          <div class="p-4 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-center">
-            <div class="text-xs font-bold text-emerald-300 uppercase">Tahap 3 · Target Ideal</div>
-            <div class="text-2xl font-black text-white mt-1">&gt; Rp 50K – 150K</div>
-            <div class="text-xs text-slate-200 mt-1">Standar Minimal 2026: 150K</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
         <div class="glass-card-emerald rounded-2xl p-6">
-          <h3 class="text-base font-bold text-white mb-3">Target &lt; Rp 25.000 sd Closing 2026</h3>
-          <div class="space-y-2.5 text-sm">
-            <div class="flex justify-between p-3 rounded-xl bg-black/30 border border-white/10">
-              <span class="text-slate-300">Jambi</span>
-              <span class="font-bold text-emerald-400">&lt; 10%</span>
-            </div>
-            <div class="flex justify-between p-3 rounded-xl bg-black/30 border border-white/10">
-              <span class="text-slate-300">Sarolangun</span>
-              <span class="font-bold text-amber-300">&lt; 20%</span>
-            </div>
-          </div>
+          <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider">Target Closing 2026 — Jambi</div>
+          <div class="text-4xl font-black text-white mt-2">&lt; 20<span class="text-2xl text-emerald-400">%</span></div>
+          <p class="text-xs text-slate-300 mt-1.5">Outlet dengan nilai transaksi <strong>&lt; Rp 25 Ribu</strong></p>
         </div>
-
         <div class="glass-card-gold rounded-2xl p-6">
-          <h3 class="text-base font-bold text-white mb-3">PR di Everbright</h3>
-          <ul class="space-y-2.5 text-sm text-slate-300">
-            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i><span>Optimalisasi <strong>Sales Mix</strong>.</span></li>
-            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i><span>Min. pembukaan <strong>50 faktur</strong> untuk Mix principle.</span></li>
-            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i><span><strong>70% toko</strong> adalah toko cash.</span></li>
-          </ul>
-        </div>
-
-        <div class="glass-card rounded-2xl p-6 border border-rose-500/30">
-          <h3 class="text-base font-bold text-white mb-3">Evaluasi Data Outlet MHS</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            Fokus pada outlet dengan <strong>drop size &lt; Rp 50.000</strong> akibat penurunan drop size pengambilan di bulan <strong>Agustus</strong>, agar segera naik kembali ke standar target.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 8: LOYALTY Q3 & Q4 ==================== -->
-    <section class="slide" data-index="7" data-group="loyalty">
-      <div class="mb-6">
-        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">03 · Loyalty &amp; Outlet Hub</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Loyalty Q3 &amp; Q4</h2>
-        <p class="text-sm text-slate-400 mt-1">Evaluasi pencapaian program pengikatan toko periodik per kuartal.</p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
-        <div class="glass-card-emerald rounded-3xl p-8 flex flex-col items-center justify-center">
-          <div class="relative w-52 h-52 sm:w-60 sm:h-60">
-            <svg viewBox="0 0 36 36" class="w-full h-full -rotate-90">
-              <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="3.2" />
-              <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="url(#loyaltyGrad)" stroke-width="3.4" stroke-dasharray="74, 100" stroke-linecap="round" />
-              <defs>
-                <linearGradient id="loyaltyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#10b981" />
-                  <stop offset="100%" stop-color="#d4af37" />
-                </linearGradient>
-              </defs>
-            </svg>
-            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
-              <span class="text-5xl font-black text-white">74%</span>
-              <span class="text-xs font-semibold text-amber-300 uppercase tracking-wider mt-1">Hit Rate</span>
-            </div>
-          </div>
-          <div class="mt-6 flex flex-wrap justify-center gap-5 text-sm">
-            <div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-emerald-400"></span>Achieve: <strong class="text-white">31 Toko</strong></div>
-            <div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-slate-600"></span>Belum Achieve: <strong class="text-white">10 Toko (26%)</strong></div>
-          </div>
-        </div>
-
-        <div class="space-y-4">
-          <div class="glass-card rounded-2xl p-6">
-            <div class="text-xs font-bold text-amber-300 uppercase mb-1">Dampak Omset</div>
-            <h3 class="text-lg font-bold text-white mb-2">31 dari 41 Toko Pengajuan Berhasil Achieve</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Program Loyalty berdampak <strong>sangat baik pada pertumbuhan omset wilayah Provinsi Jambi</strong> karena mengikat toko secara periodik per kuartal.
-            </p>
-          </div>
-          <div class="glass-card-gold rounded-2xl p-6">
-            <div class="text-xs font-bold text-amber-300 uppercase mb-1">Follow-Up Q4</div>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Lakukan pendekatan khusus pada <strong>10 toko (26%)</strong> yang belum achieve untuk meningkatkan rasio keberhasilan pada kuartal berikutnya.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 9: OUTLET HUB ==================== -->
-    <section class="slide" data-index="8" data-group="loyalty">
-      <div class="mb-6">
-        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">03 · Loyalty &amp; Outlet Hub</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Outlet Hub</h2>
-        <p class="text-sm text-slate-400 mt-1">Dasar, kriteria, dan prioritas penambahan Outlet Hub di Provinsi Jambi.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="glass-card rounded-2xl p-6">
-          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
-            <i data-lucide="filter" class="w-5 h-5 text-emerald-400"></i>
-            Dasar &amp; Kriteria Penambahan
-          </h3>
-          <ul class="space-y-3 text-sm text-slate-300">
-            <li class="p-3.5 rounded-xl bg-black/30 border border-white/10">
-              Dasar penambahan: Kecamatan dengan tingkat <strong class="text-amber-300">CL &lt; 5,7%</strong>.
-            </li>
-            <li class="p-3.5 rounded-xl bg-black/30 border border-white/10">
-              Kriteria: Outlet <strong>di luar peserta Loyalty SM2</strong> dan <strong>Loyalty Mini Grosir ASCK</strong>.
-            </li>
-          </ul>
-        </div>
-
-        <div class="glass-card-emerald rounded-2xl p-6">
-          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
-            <i data-lucide="map-pinned" class="w-5 h-5 text-amber-400"></i>
-            Prioritas Utama: Second City
-          </h3>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <div class="p-4 rounded-xl bg-black/35 border border-emerald-400/25 text-center">
-              <div class="text-sm font-bold text-white">Muara Bungo</div>
-              <div class="text-xs text-emerald-300 mt-1">15 Hub</div>
-            </div>
-            <div class="p-4 rounded-xl bg-black/35 border border-emerald-400/25 text-center">
-              <div class="text-sm font-bold text-white">Sarolangun</div>
-              <div class="text-xs text-emerald-300 mt-1">15 Hub</div>
-            </div>
-            <div class="p-4 rounded-xl bg-black/35 border border-emerald-400/25 text-center">
-              <div class="text-sm font-bold text-white">Kerinci</div>
-              <div class="text-xs text-emerald-300 mt-1">12 Hub</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 10: EXPANSION COVERAGE ==================== -->
-    <section class="slide" data-index="9" data-group="sog">
-      <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">04 · Expansion &amp; SOG 2027</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Expansion Coverage</h2>
-          <p class="text-sm text-slate-400 mt-1">Solusi strategis area di luar jangkauan pengantaran langsung distributor.</p>
-        </div>
-        <div class="inline-flex bg-black/40 p-1 rounded-xl border border-white/10">
-          <button onclick="switchExpansionTab('jambi')" id="btnExpJambi" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition">Jambi</button>
-          <button onclick="switchExpansionTab('sarolangun')" id="btnExpSarolangun" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">Sarolangun</button>
-        </div>
-      </div>
-      <div id="expansionContent"></div>
-    </section>
-
-    <!-- ==================== SLIDE 11: SOG 2027 KALKULATOR & BREAKDOWN ==================== -->
-    <section class="slide" data-index="10" data-group="sog">
-      <div class="mb-5">
-        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">04 · Expansion &amp; SOG 2027</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">SOG 2027 — Kalkulator &amp; Breakdown per Area</h2>
-        <p class="text-sm text-slate-400 mt-1">Sesuaikan slider/input asumsi target Outlet Hub dan jumlah NOO untuk simulasi otomatis.</p>
-      </div>
-
-      <!-- Interactive Controls -->
-      <div class="glass-card rounded-2xl p-4 sm:p-5 mb-5 grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div>
-          <div class="flex justify-between text-xs font-semibold mb-2">
-            <span class="text-slate-300">Asumsi Target Sales / Outlet Hub / bln</span>
-            <span id="labelHubTarget" class="text-emerald-300 font-bold">Rp 5.000.000</span>
-          </div>
-          <input type="range" id="inputHubTarget" min="3000000" max="10000000" step="500000" value="5000000" oninput="recalculateSog()" class="w-full cursor-pointer" />
-        </div>
-        <div>
-          <div class="flex justify-between text-xs font-semibold mb-2">
-            <span class="text-slate-300">Jumlah NOO per Area (× Rp 50.000)</span>
-            <span id="labelNooCount" class="text-amber-300 font-bold">290 Outlet</span>
-          </div>
-          <input type="range" id="inputNooCount" min="100" max="500" step="10" value="290" oninput="recalculateSog()" class="w-full cursor-pointer" />
+          <div class="text-xs font-bold text-amber-300 uppercase tracking-wider">Target Closing 2026 — Sarolangun</div>
+          <div class="text-4xl font-black text-white mt-2">&lt; 30<span class="text-2xl text-amber-300">%</span></div>
+          <p class="text-xs text-slate-300 mt-1.5">Outlet dengan nilai transaksi <strong>&lt; Rp 25 Ribu</strong></p>
         </div>
       </div>
 
-      <!-- 4 Area Cards -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4" id="sogBreakdownCards"></div>
-
-      <!-- ALL AREA JAMBI Summary -->
-      <div class="glass-card-gold rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <div class="text-xs font-bold text-amber-300 uppercase tracking-wider">ALL AREA JAMBI (Total 72 Outlet Hub)</div>
-          <div class="text-sm text-slate-300 mt-0.5">PJP Refreshment min. 25–50 rb/brand/faktur · ASCK Guava 30% AVG Chingku 2026</div>
-        </div>
-        <div class="flex items-center gap-6 shrink-0">
-          <div class="text-right">
-            <div class="text-xs text-slate-400">Omset Hub / Bulan</div>
-            <div id="sogTotalMonthly" class="text-2xl font-black text-amber-300">Rp 360 Jt</div>
-          </div>
-          <div class="text-right">
-            <div class="text-xs text-slate-400">Omset Hub / Tahun</div>
-            <div id="sogTotalYearly" class="text-2xl font-black text-white">Rp 4,32 M</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 12: PLAN IMPROVEMENT & CLOSING ==================== -->
-    <section class="slide" data-index="11" data-group="sog">
-      <div class="mb-5">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">04 · Expansion &amp; SOG 2027</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Plan Improvement &amp; Closing</h2>
-      </div>
-
-      <!-- Summary Table -->
-      <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto mb-6">
-        <table class="w-full text-left border-collapse min-w-[600px] text-sm">
+      <!-- Tabel PR Everbright -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto">
+        <div class="text-xs font-bold text-amber-300 uppercase tracking-wider mb-3">Tabel PR di Everbright</div>
+        <table class="w-full text-left border-collapse min-w-[540px] text-sm">
           <thead>
-            <tr class="border-b border-white/10 text-xs font-semibold text-slate-400 uppercase">
-              <th class="py-2.5 px-4">Prioritas</th>
-              <th class="py-2.5 px-4">Kondisi / Temuan</th>
-              <th class="py-2.5 px-4">Action Plan</th>
+            <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+              <th class="py-2.5 px-4">Fokus PR</th>
+              <th class="py-2.5 px-4">Target / Kondisi</th>
+              <th class="py-2.5 px-4">Tindakan Perbaikan</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-white/5">
             <tr>
-              <td class="py-3 px-4 font-bold text-rose-300">1. Drop Size</td>
-              <td class="py-3 px-4 text-slate-300">Ach 27% (Actual 1.116 vs Target 4.154)</td>
-              <td class="py-3 px-4 text-white">Fokus PJP Refreshment &amp; evaluasi MHS &lt;50K</td>
+              <td class="py-3 px-4 font-bold text-white">Sales Mix</td>
+              <td class="py-3 px-4 text-slate-300">Belum merata antar SKU</td>
+              <td class="py-3 px-4 text-emerald-300">Dorong penjualan cross-brand pada setiap kunjungan</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-bold text-amber-300">2. Brand Minus</td>
-              <td class="py-3 px-4 text-slate-300">Force Magic, Antis, Vegeta, Scrubber, Plossa</td>
-              <td class="py-3 px-4 text-white">Mix Principle &amp; minimal 50 faktur</td>
+              <td class="py-3 px-4 font-bold text-white">Mix Principle</td>
+              <td class="py-3 px-4 text-amber-300 font-semibold">Minimal 50 faktur</td>
+              <td class="py-3 px-4 text-slate-300">Wajibkan pembukaan faktur mix pada salesman</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-bold text-rose-300">3. EC/day Kerinci</td>
-              <td class="py-3 px-4 text-slate-300">Satu-satunya distrik perlu perbaikan EC/day</td>
-              <td class="py-3 px-4 text-white">Join Visit &amp; Coaching bersama Team Leader</td>
+              <td class="py-3 px-4 font-bold text-white">Struktur Pembayaran</td>
+              <td class="py-3 px-4 text-white font-semibold">70% toko adalah toko cash</td>
+              <td class="py-3 px-4 text-slate-300">Optimalkan paket promo cash untuk naikkan drop size</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold text-rose-200">Evaluasi MHS</td>
+              <td class="py-3 px-4 text-rose-300 font-semibold">Outlet drop size &lt; 50K</td>
+              <td class="py-3 px-4 text-slate-300">Evaluasi data MHS agar outlet under &lt;50 Ribu berkurang</td>
             </tr>
           </tbody>
         </table>
       </div>
+    </section>
 
-      <!-- Closing Card -->
-      <div class="glass-card-emerald rounded-3xl p-7 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
-        <div>
-          <h3 class="text-2xl sm:text-3xl font-black text-white">Thank You</h3>
-          <p class="text-amber-300 font-semibold mt-1">Andreas Louis · Jambi - Indonesia</p>
-          <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-            <strong>PT Marketama Indah</strong>, Jl. Rawa Sumur II Blok DD No. 13, Pulogadung Industrial Area, Jakarta Timur<br />
-            Phone: +62 21 460 9482 · Fax: +62 21 461 5957
+    <!-- ==================== SLIDE 8: LOYALTY Q4 EVALUATION ==================== -->
+    <section class="slide" data-index="7" data-group="loyalty">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">03 · Loyalty Q4</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Loyalty Q4 Evaluation</h2>
+        <p class="text-sm text-slate-400 mt-1">Evaluasi 41 toko pengajuan Loyalty Q4 terhadap peluang closing Q4 &amp; Semester 2.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+        <!-- Donut Chart -->
+        <div class="glass-card-emerald rounded-3xl p-8 flex flex-col items-center justify-center">
+          <div class="relative w-52 h-52 sm:w-60 sm:h-60">
+            <svg viewBox="0 0 36 36" class="w-full h-full -rotate-90">
+              <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="rgba(244,63,94,0.28)" stroke-width="3.2" />
+              <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="url(#loyGrad)" stroke-width="3.4" stroke-dasharray="73, 100" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="loyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#10b981" />
+                  <stop offset="100%" stop-color="#f59e0b" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+              <span class="text-5xl font-black text-white">73%</span>
+              <span class="text-xs font-bold text-amber-300 uppercase tracking-wider mt-1">Berpeluang</span>
+            </div>
+          </div>
+          <div class="mt-5 flex flex-wrap justify-center gap-4 text-sm">
+            <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-emerald-400"></span>30 Toko Berpeluang (73%)</span>
+            <span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-rose-400"></span>11 Toko Tidak On Track (27%)</span>
+          </div>
+        </div>
+
+        <!-- Tabel Impact & Follow-up -->
+        <div class="glass-card rounded-2xl p-5 overflow-x-auto">
+          <div class="text-xs font-bold text-amber-300 uppercase tracking-wider mb-3">Tabel Impact &amp; Rencana Follow-Up</div>
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+                <th class="py-2.5 px-3">Segmen</th>
+                <th class="py-2.5 px-3 text-right">Jumlah</th>
+                <th class="py-2.5 px-3">Rencana Follow-Up</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/5">
+              <tr>
+                <td class="py-3 px-3 font-semibold text-white">Total Pengajuan</td>
+                <td class="py-3 px-3 text-right font-bold text-white">41 Toko</td>
+                <td class="py-3 px-3 text-slate-300">Monitoring periodik per kuartal</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 font-semibold text-emerald-300">Berpeluang Closing Q4 &amp; S2</td>
+                <td class="py-3 px-3 text-right font-bold text-emerald-300">30 Toko (73%)</td>
+                <td class="py-3 px-3 text-slate-200">Kawal stok &amp; pemenuhan target akhir kuartal</td>
+              </tr>
+              <tr class="bg-rose-500/10">
+                <td class="py-3 px-3 font-semibold text-rose-300">Tidak On Track</td>
+                <td class="py-3 px-3 text-right font-bold text-rose-300">11 Toko (27%)</td>
+                <td class="py-3 px-3 text-rose-100">Kunjungan khusus &amp; evaluasi hambatan order</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="mt-4 text-xs text-slate-300 bg-black/30 p-3 rounded-xl border border-white/5">
+            <strong>Dampak Bisnis:</strong> Program Loyalty berdampak sangat baik pada pertumbuhan omset di wilayah Provinsi Jambi karena mengikat toko secara periodik per kuartal.
           </p>
         </div>
-        <button onclick="goToSlide(0)" class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition">
-          <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-          Kembali ke Cover
-        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 9: PLAN IMPROVEMENT & EXPANSION COVERAGE ==================== -->
+    <section class="slide" data-index="8" data-group="sog">
+      <div class="mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">04 · Improvement &amp; SOG 2027</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Plan Improvement &amp; Expansion Coverage</h2>
+        </div>
+        <div class="inline-flex flex-wrap bg-black/40 p-1 rounded-xl border border-white/10 gap-1">
+          <button onclick="switchTab9('matrix')" id="tab9Matrix" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition">Plan Improvement</button>
+          <button onclick="switchTab9('jambi')" id="tab9Jambi" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">Expansion Jambi</button>
+          <button onclick="switchTab9('saro')" id="tab9Saro" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition">Expansion Sarolangun</button>
+        </div>
+      </div>
+
+      <div id="tab9Content"></div>
+    </section>
+
+    <!-- ==================== SLIDE 10: SOG 2027 & KALKULATOR INTERAKTIF ==================== -->
+    <section class="slide" data-index="9" data-group="sog">
+      <div class="mb-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">04 · Improvement &amp; SOG 2027</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">SOG 2027 — Rincian Per Area &amp; Kalkulator Interaktif</h2>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 mb-4 grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div>
+          <div class="flex justify-between text-xs font-semibold mb-1.5">
+            <span class="text-slate-300">Asumsi Sales / Outlet Hub / bulan</span>
+            <span id="lblHubVal" class="text-emerald-300 font-bold">Rp 5.000.000</span>
+          </div>
+          <input type="range" id="inpHubVal" min="2000000" max="10000000" step="500000" value="5000000" oninput="calcSog2027()" class="w-full cursor-pointer" />
+        </div>
+        <div>
+          <div class="flex justify-between text-xs font-semibold mb-1.5">
+            <span class="text-slate-300">Potensi NOO (× Rp 50.000 / outlet)</span>
+            <span id="lblNooVal" class="text-amber-300 font-bold">290 Outlet</span>
+          </div>
+          <input type="range" id="inpNooVal" min="100" max="500" step="10" value="290" oninput="calcSog2027()" class="w-full cursor-pointer" />
+        </div>
+      </div>
+
+      <!-- KPI Output -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+        <div class="glass-card-emerald rounded-2xl p-4">
+          <div class="text-xs text-emerald-300 uppercase font-semibold">Omset Hub / Bulan</div>
+          <div id="outHubMonthly" class="text-2xl font-black text-white mt-1">Rp 360.000.000</div>
+        </div>
+        <div class="glass-card-gold rounded-2xl p-4">
+          <div class="text-xs text-amber-300 uppercase font-semibold">Omset Hub / Tahun</div>
+          <div id="outHubYearly" class="text-2xl font-black text-amber-300 mt-1">Rp 4,32 Miliar</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 border border-teal-500/35">
+          <div class="text-xs text-teal-300 uppercase font-semibold">Potensi NOO / Bulan</div>
+          <div id="outNooMonthly" class="text-2xl font-black text-white mt-1">Rp 14.500.000</div>
+        </div>
+      </div>
+
+      <!-- Tabel Target SOG 2027 per Area -->
+      <div class="glass-card rounded-2xl p-4 overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[600px] text-sm">
+          <thead>
+            <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+              <th class="py-2.5 px-3">Area</th>
+              <th class="py-2.5 px-3 text-center">Target Outlet Hub</th>
+              <th class="py-2.5 px-3 text-right">Proyeksi Hub / Bln</th>
+              <th class="py-2.5 px-3">PJP Refreshment</th>
+              <th class="py-2.5 px-3">ASCK Guava</th>
+            </tr>
+          </thead>
+          <tbody id="sogTableBody" class="divide-y divide-white/5"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 11: CLOSING & CONTACT ==================== -->
+    <section class="slide" data-index="10" data-group="sog">
+      <div class="glass-card-emerald rounded-3xl p-8 sm:p-12 lg:p-16 text-center relative overflow-hidden shadow-2xl">
+        <div class="max-w-2xl mx-auto">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-bold uppercase tracking-widest mb-5">
+            Enesis Group — GT Jambi
+          </div>
+          <h2 class="text-4xl sm:text-5xl font-black text-white mb-2">Terima Kasih</h2>
+          <p class="text-lg font-bold text-emerald-300">Andreas Louis — Jambi, Indonesia</p>
+
+          <div class="mt-8 p-6 rounded-2xl bg-black/40 border border-white/10 text-left space-y-3 text-sm text-slate-300">
+            <div class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
+              <span><strong>PT Marketama Indah</strong><br />Jl. Rawa Sumur II Blok DD No. 13, Pulogadung Industrial Area, Jatinegara, Cakung, East Jakarta.</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="phone" class="w-5 h-5 text-amber-400 shrink-0"></i>
+              <span>Phone: +62 21 460 9482 &nbsp;|&nbsp; Fax: +62 21 461 5957</span>
+            </div>
+          </div>
+
+          <button onclick="goToSlide(0)" class="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+            Kembali ke Cover
+          </button>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- BOTTOM NAVIGATION BAR -->
+  <!-- BOTTOM NAVIGATION -->
   <footer class="sticky bottom-0 z-40 glass-card border-t border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <button onclick="prevSlide()" id="btnPrev" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 text-sm font-semibold disabled:opacity-30 disabled:cursor-not-allowed transition">
@@ -865,69 +800,120 @@
     const totalSlides = slides.length;
     let currentSlide = 0;
 
-    // Slide 2: Sales Brands
-    const salesBrands = [
-      { name: 'Adem Sari', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand · Growth' },
-      { name: 'Kispray', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand · Growth' },
-      { name: 'Soffell', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand · Growth' },
-      { name: 'ASCK', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand · Growth' },
-      { name: 'Force Magic', type: 'minus', status: 'Minus Growth', note: 'Underperform · Minus' },
-      { name: 'Antis', type: 'minus', status: 'Minus Growth', note: 'Underperform · Minus' },
-      { name: 'Vegeta', type: 'minus', status: 'Minus Growth', note: 'Underperform · Minus' },
-      { name: 'Scrubber', type: 'minus', status: 'Minus Growth', note: 'Underperform · Minus' },
+    // Slide 2: Sales Data
+    const soData = [
+      { brand: 'Adem Sari', type: 'core', status: 'Achieve Target YTD & Growth SP', action: 'Pertahankan ketersediaan & visibility' },
+      { brand: 'Kispray', type: 'core', status: 'Achieve Target YTD & Growth SP', action: 'Jaga momentum distribusi & promo' },
+      { brand: 'Soffell', type: 'core', status: 'Achieve Target YTD & Growth SP', action: 'Kuatkan penetrasi di area Jambi & Sarolangun' },
+      { brand: 'ASCK', type: 'core', status: 'Achieve Target YTD & Growth SP', action: 'Akselerasi Mini Grosir & varian Guava' },
+      { brand: 'Force Magic', type: 'minus', status: 'Minus Growth', action: 'Perluasan distribusi & mix faktur' },
+      { brand: 'Antis', type: 'minus', status: 'Minus Growth', action: 'Dorong bundling & penempatan strategis' },
+      { brand: 'Vegeta', type: 'minus', status: 'Minus Growth', action: 'Pastikan kelancaran stok masuk lebih awal' },
+      { brand: 'Scrubber', type: 'minus', status: 'Minus Growth', action: 'Edukasi & dorong trial outlet potensial' },
+    ];
+    let soFilter = 'all';
+    let soAsc = true;
+
+    // Slide 3: OA Data
+    const oaData = [
+      { brand: 'Adem Sari', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand penopang utama OA' },
+      { brand: 'Kispray', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand stabil' },
+      { brand: 'ASCK', type: 'core', status: 'Achieve Target YTD & Growth SP', note: 'Core Brand bertumbuh baik' },
+      { brand: 'Soffell', type: 'core', status: 'Growth Positif vs LY*', note: 'Belum capai target 100%, sudah growth vs LY' },
+      { brand: 'Plossa', type: 'minus', status: 'Minus Growth', note: 'Fokus penambahan OA baru' },
+      { brand: 'Vegeta', type: 'minus', status: 'Minus Growth', note: 'Fokus ketersediaan stok' },
+      { brand: 'Antis', type: 'minus', status: 'Minus Growth', note: 'Fokus mix principle' },
+      { brand: 'Force Magic', type: 'minus', status: 'Minus Growth', note: 'Fokus re-aktivasi outlet' },
+      { brand: 'Scrubber', type: 'minus', status: 'Minus Growth', note: 'Fokus penetrasi outlet baru' },
     ];
 
-    // Slide 4: Heatmap Matrix Brand vs Wilayah
-    const matrixData = {
-      MTD: [
-        { brand: 'Adem Sari', total: 'ok', jambi: 'ok', saro: 'ok', bungo: 'ok', kerinci: 'ok' },
-        { brand: 'ASCK', total: 'ok', jambi: 'ok', saro: 'ok', bungo: 'ok', kerinci: 'ok' },
-        { brand: 'Kispray', total: 'ok', jambi: 'ok', saro: 'ok', bungo: 'ok', kerinci: 'ok' },
-        { brand: 'Soffell', total: 'mid', jambi: 'bad', saro: 'bad', bungo: 'mid', kerinci: 'mid' },
-        { brand: 'Plossa', total: 'bad', jambi: 'bad', saro: 'bad', bungo: 'mid', kerinci: 'bad' },
-        { brand: 'Vegeta', total: 'bad', jambi: 'bad', saro: 'bad', bungo: 'mid', kerinci: 'bad' },
-      ],
-      YTD: [
-        { brand: 'Adem Sari', total: 'ok', jambi: 'ok', saro: 'ok', bungo: 'ok', kerinci: 'ok' },
-        { brand: 'ASCK', total: 'ok', jambi: 'ok', saro: 'ok', bungo: 'ok', kerinci: 'ok' },
-        { brand: 'Kispray', total: 'ok', jambi: 'ok', saro: 'ok', bungo: 'ok', kerinci: 'ok' },
-        { brand: 'Soffell', total: 'ok', jambi: 'bad', saro: 'bad', bungo: 'ok', kerinci: 'mid' },
-        { brand: 'Plossa', total: 'bad', jambi: 'bad', saro: 'bad', bungo: 'mid', kerinci: 'bad' },
-        { brand: 'Vegeta', total: 'bad', jambi: 'bad', saro: 'bad', bungo: 'mid', kerinci: 'bad' },
-      ],
+    // Slide 4: Matrix Heatmap Data
+    let matrixPeriod = 'MTD';
+    let matrixMetric = 'SO';
+    const matrixDataset = {
+      MTD: {
+        SO: {
+          note: '<strong>MTD SO:</strong> <strong>Kispray &amp; Plossa</strong> minus growth vs LY di Jambi &amp; Sarolangun; <strong>Vegeta</strong> minus di semua daerah (stok masuk akhir bulan); <strong>Total Jambi: Adem Sari, ASCK, Soffell</strong> tumbuh baik vs LY.',
+          rows: [
+            { b: 'Adem Sari', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'ASCK', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Kispray', jambi: 'bad', bungo: 'mid', saro: 'bad', kerinci: 'mid', total: 'mid' },
+            { b: 'Soffell', jambi: 'ok', bungo: 'ok', saro: 'mid', kerinci: 'ok', total: 'ok' },
+            { b: 'Plossa', jambi: 'bad', bungo: 'mid', saro: 'bad', kerinci: 'mid', total: 'bad' },
+            { b: 'Vegeta', jambi: 'bad', bungo: 'bad', saro: 'bad', kerinci: 'bad', total: 'bad' },
+          ],
+        },
+        OA: {
+          note: '<strong>MTD OA:</strong> <strong>Adem Sari &amp; Kispray</strong> minus terdalam vs LY di semua area; <strong>Total Jambi: ASCK, Soffell, Plossa, Vegeta</strong> tumbuh baik vs LY.',
+          rows: [
+            { b: 'Adem Sari', jambi: 'bad', bungo: 'bad', saro: 'bad', kerinci: 'bad', total: 'bad' },
+            { b: 'ASCK', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Kispray', jambi: 'bad', bungo: 'bad', saro: 'bad', kerinci: 'bad', total: 'bad' },
+            { b: 'Soffell', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Plossa', jambi: 'ok', bungo: 'ok', saro: 'mid', kerinci: 'ok', total: 'ok' },
+            { b: 'Vegeta', jambi: 'ok', bungo: 'ok', saro: 'mid', kerinci: 'ok', total: 'ok' },
+          ],
+        },
+      },
+      YTD: {
+        SO: {
+          note: '<strong>YTD SO:</strong> <strong>Plossa &amp; Vegeta</strong> minus keseluruhan; <strong>Total Jambi: Adem Sari, ASCK, Kispray, Soffell</strong> tumbuh baik vs LY.',
+          rows: [
+            { b: 'Adem Sari', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'ASCK', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Kispray', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Soffell', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Plossa', jambi: 'bad', bungo: 'bad', saro: 'bad', kerinci: 'bad', total: 'bad' },
+            { b: 'Vegeta', jambi: 'bad', bungo: 'bad', saro: 'bad', kerinci: 'bad', total: 'bad' },
+          ],
+        },
+        OA: {
+          note: '<strong>YTD OA:</strong> <strong>Soffell</strong> minus di Sarolangun &amp; Jambi; <strong>Total Jambi: Adem Sari, ASCK, Kispray, Soffell</strong> tumbuh baik vs LY.',
+          rows: [
+            { b: 'Adem Sari', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'ASCK', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Kispray', jambi: 'ok', bungo: 'ok', saro: 'ok', kerinci: 'ok', total: 'ok' },
+            { b: 'Soffell', jambi: 'bad', bungo: 'ok', saro: 'bad', kerinci: 'ok', total: 'ok' },
+            { b: 'Plossa', jambi: 'mid', bungo: 'mid', saro: 'bad', kerinci: 'mid', total: 'bad' },
+            { b: 'Vegeta', jambi: 'mid', bungo: 'mid', saro: 'bad', kerinci: 'mid', total: 'bad' },
+          ],
+        },
+      },
     };
 
-    const statusBadge = {
+    const pillHtml = {
       ok: '<span class="inline-flex px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Growth</span>',
-      mid: '<span class="inline-flex px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">Flat</span>',
+      mid: '<span class="inline-flex px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">Moderat</span>',
       bad: '<span class="inline-flex px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/30">Minus</span>',
     };
 
     function init() {
       lucide.createIcons();
       renderDots();
-      filterSalesBrands('all');
-      switchMatrixMode('MTD');
-      switchExpansionTab('jambi');
-      recalculateSog();
+      filterSalesTable('all');
+      filterOaTable('all');
+      renderMatrix();
+      switchTab9('matrix');
+      calcSog2027();
       updateSlideUI();
     }
 
     function renderDots() {
-      const container = document.getElementById('dotIndicators');
-      container.innerHTML = '';
+      const c = document.getElementById('dotIndicators');
+      c.innerHTML = '';
       for (let i = 0; i < totalSlides; i++) {
-        const dot = document.createElement('button');
-        dot.onclick = () => goToSlide(i);
-        dot.className = 'w-2.5 h-2.5 rounded-full transition-all shrink-0';
-        dot.setAttribute('aria-label', `Slide ${i + 1}`);
-        container.appendChild(dot);
+        const b = document.createElement('button');
+        b.onclick = () => goToSlide(i);
+        b.className = 'w-2.5 h-2.5 rounded-full transition-all shrink-0';
+        b.setAttribute('aria-label', `Slide ${i + 1}`);
+        c.appendChild(b);
       }
     }
 
     function updateSlideUI() {
-      slides.forEach((s, idx) => s.classList.toggle('active', idx === currentSlide));
+      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
       document.getElementById('slideCounter').textContent = `${currentSlide + 1} / ${totalSlides}`;
+      document.getElementById('quickJumpSelect').value = String(currentSlide);
       document.getElementById('progressBar').style.width = `${((currentSlide + 1) / totalSlides) * 100}%`;
       document.getElementById('btnPrev').disabled = currentSlide === 0;
       document.getElementById('btnNext').disabled = currentSlide === totalSlides - 1;
@@ -935,22 +921,21 @@
       const dots = document.getElementById('dotIndicators').children;
       for (let i = 0; i < dots.length; i++) {
         dots[i].className = i === currentSlide
-          ? 'w-6 h-2.5 rounded-full bg-gradient-to-r from-emerald-400 to-amber-300 transition-all shrink-0'
+          ? 'w-6 h-2.5 rounded-full bg-gradient-to-r from-emerald-400 to-amber-400 transition-all shrink-0'
           : 'w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-all shrink-0';
       }
 
-      const activeGroup = slides[currentSlide].getAttribute('data-group');
-      document.querySelectorAll('.nav-pill').forEach((btn) => {
-        const isActive = btn.getAttribute('data-nav-group') === activeGroup;
-        btn.className = isActive
+      const grp = slides[currentSlide].getAttribute('data-group');
+      document.querySelectorAll('.nav-pill').forEach((el) => {
+        el.className = el.getAttribute('data-nav-group') === grp
           ? 'nav-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 transition'
           : 'nav-pill px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition';
       });
     }
 
-    function goToSlide(index) {
-      if (index < 0 || index >= totalSlides) return;
-      currentSlide = index;
+    function goToSlide(idx) {
+      if (idx < 0 || idx >= totalSlides) return;
+      currentSlide = idx;
       updateSlideUI();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -963,68 +948,135 @@
     });
 
     function toggleFullscreen() {
-      if (!document.fullscreenElement) {
-        document.documentElement.requestFullscreen().catch(() => {});
-      } else {
-        document.exitFullscreen().catch(() => {});
-      }
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+      else document.exitFullscreen().catch(() => {});
     }
 
-    // Slide 2: Brand Filter
-    function filterSalesBrands(filter) {
-      const buttons = { all: 'btnBrandAll', core: 'btnBrandCore', minus: 'btnBrandMinus' };
-      Object.entries(buttons).forEach(([k, id]) => {
-        document.getElementById(id).className = k === filter
+    // Slide 2: Sales Table
+    function filterSalesTable(f) {
+      soFilter = f;
+      ['all', 'core', 'minus'].forEach((k) => {
+        const id = k === 'all' ? 'btnSoAll' : k === 'core' ? 'btnSoCore' : 'btnSoMinus';
+        document.getElementById(id).className = k === f
           ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 transition'
           : 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
       });
-      const filtered = filter === 'all' ? salesBrands : salesBrands.filter((b) => b.type === filter);
-      document.getElementById('salesBrandGrid').innerHTML = filtered.map((b) => `
-        <div class="glass-card rounded-2xl p-4 border ${b.type === 'core' ? 'border-emerald-500/35' : 'border-rose-500/35'}">
-          <div class="flex items-center justify-between mb-2">
-            <span class="font-bold text-white text-sm">${b.name}</span>
-            <span class="w-2.5 h-2.5 rounded-full ${b.type === 'core' ? 'bg-emerald-400' : 'bg-rose-400'}"></span>
-          </div>
-          <div class="text-xs font-semibold ${b.type === 'core' ? 'text-emerald-300' : 'text-rose-300'}">${b.status}</div>
-          <div class="text-xs text-slate-400 mt-1">${b.note}</div>
-        </div>
-      `).join('');
+      renderSalesRows();
     }
-
-    // Slide 4: Matrix Switch
-    function switchMatrixMode(mode) {
-      document.getElementById('btnMatrixMTD').className = mode === 'MTD'
-        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
-        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
-      document.getElementById('btnMatrixYTD').className = mode === 'YTD'
-        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
-        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
-      document.getElementById('matrixBadgeLabel').textContent = `Menampilkan Data: ${mode} Nov 2026`;
-
-      document.getElementById('matrixTableBody').innerHTML = matrixData[mode].map((r) => `
+    function sortSalesTable() {
+      soAsc = !soAsc;
+      renderSalesRows();
+    }
+    function renderSalesRows() {
+      const list = (soFilter === 'all' ? [...soData] : soData.filter((d) => d.type === soFilter))
+        .sort((a, b) => soAsc ? a.brand.localeCompare(b.brand) : b.brand.localeCompare(a.brand));
+      document.getElementById('salesTableBody').innerHTML = list.map((d) => `
         <tr>
-          <td class="py-3 px-3 font-bold text-white">${r.brand}</td>
-          <td class="py-3 px-3 text-center">${statusBadge[r.total]}</td>
-          <td class="py-3 px-3 text-center">${statusBadge[r.jambi]}</td>
-          <td class="py-3 px-3 text-center">${statusBadge[r.saro]}</td>
-          <td class="py-3 px-3 text-center">${statusBadge[r.bungo]}</td>
-          <td class="py-3 px-3 text-center">${statusBadge[r.kerinci]}</td>
+          <td class="py-2.5 px-4 font-bold text-white">${d.brand}</td>
+          <td class="py-2.5 px-4">${d.type === 'core' ? '<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-semibold">Core Brand</span>' : '<span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 text-xs font-semibold">Minus Growth</span>'}</td>
+          <td class="py-2.5 px-4 text-slate-200">${d.status}</td>
+          <td class="py-2.5 px-4 text-slate-400">${d.action}</td>
         </tr>
       `).join('');
     }
 
-    // Slide 10: Expansion Tab
-    function switchExpansionTab(area) {
-      document.getElementById('btnExpJambi').className = area === 'jambi'
-        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
-        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
-      document.getElementById('btnExpSarolangun').className = area === 'sarolangun'
-        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
-        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+    // Slide 3: OA Table
+    function filterOaTable(f) {
+      ['all', 'core', 'minus'].forEach((k) => {
+        const id = k === 'all' ? 'btnOaAll' : k === 'core' ? 'btnOaCore' : 'btnOaMinus';
+        document.getElementById(id).className = k === f
+          ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 transition'
+          : 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
+      });
+      const list = f === 'all' ? oaData : oaData.filter((d) => d.type === f);
+      document.getElementById('oaTableBody').innerHTML = list.map((d) => `
+        <tr>
+          <td class="py-2.5 px-4 font-bold text-white">${d.brand}</td>
+          <td class="py-2.5 px-4">${d.type === 'core' ? '<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-semibold">Core Brand</span>' : '<span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 text-xs font-semibold">Minus Growth</span>'}</td>
+          <td class="py-2.5 px-4 ${d.brand === 'Soffell' ? 'text-amber-300 font-semibold' : 'text-slate-200'}">${d.status}</td>
+          <td class="py-2.5 px-4 text-slate-400">${d.note}</td>
+        </tr>
+      `).join('');
+    }
 
-      const content = document.getElementById('expansionContent');
-      if (area === 'jambi') {
-        content.innerHTML = `
+    // Slide 4: Matrix Heatmap
+    function setMatrixPeriod(p) {
+      matrixPeriod = p;
+      document.getElementById('btnMatMTD').className = p === 'MTD'
+        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
+        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      document.getElementById('btnMatYTD').className = p === 'YTD'
+        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
+        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      renderMatrix();
+    }
+    function setMatrixMetric(m) {
+      matrixMetric = m;
+      document.getElementById('btnMatSO').className = m === 'SO'
+        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-slate-950 transition'
+        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      document.getElementById('btnMatOA').className = m === 'OA'
+        ? 'px-4 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-slate-950 transition'
+        : 'px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      renderMatrix();
+    }
+    function renderMatrix() {
+      const ds = matrixDataset[matrixPeriod][matrixMetric];
+      document.getElementById('matrixTitleBadge').textContent = `Heatmap: ${matrixPeriod} — ${matrixMetric === 'SO' ? 'Sell-Out (SO)' : 'Outlet Active (OA)'}`;
+      document.getElementById('matrixNoteBox').innerHTML = ds.note;
+      document.getElementById('matrixHeatmapBody').innerHTML = ds.rows.map((r) => `
+        <tr>
+          <td class="py-3 px-3 font-bold text-white">${r.b}</td>
+          <td class="py-3 px-3 text-center">${pillHtml[r.jambi]}</td>
+          <td class="py-3 px-3 text-center">${pillHtml[r.bungo]}</td>
+          <td class="py-3 px-3 text-center">${pillHtml[r.saro]}</td>
+          <td class="py-3 px-3 text-center">${pillHtml[r.kerinci]}</td>
+          <td class="py-3 px-3 text-center bg-white/5">${pillHtml[r.total]}</td>
+        </tr>
+      `).join('');
+    }
+
+    // Slide 9: Tabs
+    function switchTab9(tab) {
+      const ids = { matrix: 'tab9Matrix', jambi: 'tab9Jambi', saro: 'tab9Saro' };
+      Object.entries(ids).forEach(([k, id]) => {
+        document.getElementById(id).className = k === tab
+          ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 text-slate-950 transition'
+          : 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition';
+      });
+      const el = document.getElementById('tab9Content');
+      if (tab === 'matrix') {
+        el.innerHTML = `
+          <div class="glass-card rounded-2xl p-4 sm:p-5 overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[600px] text-sm">
+              <thead>
+                <tr class="border-b border-white/10 text-xs text-slate-400 uppercase">
+                  <th class="py-2.5 px-4">Fokus Masalah</th>
+                  <th class="py-2.5 px-4">Akar Masalah / Data</th>
+                  <th class="py-2.5 px-4">Rencana Perbaikan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/5">
+                <tr>
+                  <td class="py-3 px-4 font-bold text-rose-300">Drop Size</td>
+                  <td class="py-3 px-4 text-slate-300">Ach 27% (Actual 1.116 vs Target 4.154)</td>
+                  <td class="py-3 px-4 text-white">PJP Refreshment &amp; evaluasi outlet MHS &lt;50K</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-bold text-amber-300">Brand Minus (Plossa / Vegeta)</td>
+                  <td class="py-3 px-4 text-slate-300">Minus keseluruhan YTD; stok Vegeta masuk akhir bulan</td>
+                  <td class="py-3 px-4 text-white">Percepat jadwal stok &amp; wajibkan min. 50 faktur Mix Principle</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4 font-bold text-rose-300">EC Kerinci</td>
+                  <td class="py-3 px-4 text-slate-300">Satu-satunya distrik yang belum positif MTD &amp; YTD</td>
+                  <td class="py-3 px-4 text-white">Perbaikan disiplin EC/day &amp; coaching intensif lapangan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>`;
+      } else if (tab === 'jambi') {
+        el.innerHTML = `
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="glass-card rounded-2xl p-6">
               <div class="text-xs font-bold text-rose-300 uppercase mb-2">Area Belum Ter-cover Everbright Jambi</div>
@@ -1032,23 +1084,21 @@
               <div class="mt-4 space-y-2 text-sm text-slate-300">
                 <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Jarak Tempuh</span><strong class="text-white">~130 km</strong></div>
                 <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Waktu Tempuh</span><strong class="text-amber-300">&gt; 4 Jam</strong></div>
-                <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Kondisi Jalan</span><strong class="text-white">Jalan tanah / sawit</strong></div>
+                <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Kondisi Medan</span><strong class="text-white">Jalan tanah / sawit</strong></div>
               </div>
             </div>
             <div class="glass-card-emerald rounded-2xl p-6">
-              <div class="text-xs font-bold text-emerald-300 uppercase mb-2">Opsi Kedua · Toko Pareto</div>
+              <div class="text-xs font-bold text-emerald-300 uppercase mb-2">Opsi 2 · Toko Pareto</div>
               <h3 class="text-xl font-bold text-white">Kota Sabak</h3>
-              <p class="text-sm text-slate-300 mt-3 leading-relaxed">
-                Opsi penyuplaian melalui toko Pareto di Kota Sabak yang memiliki akses distribusi ke Rantau Rasau &amp; Nipah Panjang:
-              </p>
+              <p class="text-sm text-slate-300 mt-3 leading-relaxed">Outlet potensial di Kota Sabak yang dapat menyuplai area Rantau Rasau &amp; Nipah Panjang:</p>
               <div class="mt-4 p-4 rounded-xl bg-black/40 border border-amber-400/35">
-                <div class="text-xs text-amber-300 uppercase font-semibold">Outlet Potensial</div>
+                <div class="text-xs text-amber-300 uppercase font-semibold">Toko Pareto Rekomendasi</div>
                 <div class="text-lg font-extrabold text-white mt-0.5">Toko SO Kiky Nissa</div>
               </div>
             </div>
           </div>`;
       } else {
-        content.innerHTML = `
+        el.innerHTML = `
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="glass-card rounded-2xl p-6">
               <div class="text-xs font-bold text-rose-300 uppercase mb-2">Area Belum Ter-cover Everbright Sarolangun</div>
@@ -1056,59 +1106,56 @@
               <div class="mt-4 space-y-2 text-sm text-slate-300">
                 <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Jangkat</span><strong class="text-white">171 km (4 jam 37 mnt)</strong></div>
                 <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Tabir</span><strong class="text-amber-300">138 km (3 jam 24 mnt)</strong></div>
-                <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Kondisi Medan</span><strong class="text-white">Jalan kecil (&gt;4 jam)</strong></div>
+                <div class="flex justify-between p-3 rounded-xl bg-black/30"><span>Kendala</span><strong class="text-white">Medan jalan kecil</strong></div>
               </div>
             </div>
             <div class="glass-card-emerald rounded-2xl p-6">
-              <div class="text-xs font-bold text-emerald-300 uppercase mb-2">Opsi Kedua · Toko Pareto</div>
+              <div class="text-xs font-bold text-emerald-300 uppercase mb-2">Opsi 2 · Toko Pareto</div>
               <h3 class="text-xl font-bold text-white">Daerah Bangko</h3>
-              <p class="text-sm text-slate-300 mt-3 leading-relaxed">
-                Apabila pengantaran langsung dari Everbright Sarolangun terkendala jarak dan medan jalan kecil, opsi kedua adalah mencari <strong>toko Pareto di daerah Bangko</strong>.
-              </p>
+              <p class="text-sm text-slate-300 mt-3 leading-relaxed">Mencari toko Pareto yang berlokasi di <strong>daerah Bangko</strong> untuk meng-cover distribusi barang menuju Jangkat dan Tabir.</p>
             </div>
           </div>`;
       }
     }
 
-    // Slide 11: SOG 2027 Interactive Calculator
-    function recalculateSog() {
-      const targetPerHub = Number(document.getElementById('inputHubTarget').value);
-      const nooCount = Number(document.getElementById('inputNooCount').value);
-      const nooValueJuta = ((nooCount * 50000) / 1000000).toFixed(1).replace('.', ',');
-
-      document.getElementById('labelHubTarget').textContent = `Rp ${targetPerHub.toLocaleString('id-ID')}`;
-      document.getElementById('labelNooCount').textContent = `${nooCount} Outlet (Rp ${nooValueJuta} jt)`;
-
+    // Slide 10: SOG 2027 Kalkulator
+    function calcSog2027() {
+      const hubTarget = Number(document.getElementById('inpHubVal').value);
+      const nooCount = Number(document.getElementById('inpNooVal').value);
       const areas = [
-        { name: 'Jambi', hubs: 30, hasNoo: true },
-        { name: 'Muara Bungo', hubs: 15, hasNoo: false },
-        { name: 'Sarolangun', hubs: 15, hasNoo: true },
-        { name: 'Kerinci', hubs: 12, hasNoo: true },
+        { name: 'Jambi', hubs: 30 },
+        { name: 'Muara Bungo', hubs: 15 },
+        { name: 'Sarolangun', hubs: 15 },
+        { name: 'Kerinci', hubs: 12 },
       ];
-
-      document.getElementById('sogBreakdownCards').innerHTML = areas.map((a) => {
-        const revJuta = (a.hubs * targetPerHub) / 1000000;
-        return `
-          <div class="glass-card rounded-2xl p-4 border border-emerald-500/25">
-            <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-white text-sm">${a.name}</span>
-              <span class="text-xs font-bold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300">${a.hubs} Hub</span>
-            </div>
-            <div class="text-2xl font-black text-amber-300 mt-1">Rp ${revJuta.toFixed(0)} Jt<span class="text-xs text-slate-400 font-normal">/bln</span></div>
-            <div class="text-[11px] text-slate-300 mt-2 space-y-1">
-              <div>• PJP Refreshment min. 25–50 rb</div>
-              <div>• ASCK Guava 30% AVG Chingku</div>
-              ${a.hasNoo ? `<div class="text-emerald-300">• NOO: ${nooCount} × 50rb = Rp ${nooValueJuta} jt</div>` : `<div class="text-slate-500">• Fokus Outlet Hub &amp; Mix</div>`}
-            </div>
-          </div>
-        `;
-      }).join('');
-
       const totalHubs = 72;
-      const totalMonthlyJuta = (totalHubs * targetPerHub) / 1000000;
-      const totalYearlyMiliar = (totalMonthlyJuta * 12) / 1000;
-      document.getElementById('sogTotalMonthly').textContent = `Rp ${totalMonthlyJuta.toFixed(0)} Jt`;
-      document.getElementById('sogTotalYearly').textContent = `Rp ${totalYearlyMiliar.toFixed(2).replace('.', ',')} M`;
+      const monthly = totalHubs * hubTarget;
+      const yearly = monthly * 12;
+      const nooMonthly = nooCount * 50000;
+
+      document.getElementById('lblHubVal').textContent = `Rp ${hubTarget.toLocaleString('id-ID')}`;
+      document.getElementById('lblNooVal').textContent = `${nooCount} Outlet`;
+      document.getElementById('outHubMonthly').textContent = `Rp ${monthly.toLocaleString('id-ID')}`;
+      document.getElementById('outHubYearly').textContent = `Rp ${(yearly / 1e9).toFixed(2).replace('.', ',')} Miliar`;
+      document.getElementById('outNooMonthly').textContent = `Rp ${nooMonthly.toLocaleString('id-ID')}`;
+
+      document.getElementById('sogTableBody').innerHTML = areas.map((a) => `
+        <tr>
+          <td class="py-2.5 px-3 font-bold text-white">${a.name}</td>
+          <td class="py-2.5 px-3 text-center"><span class="px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold text-xs">${a.hubs} Hub</span></td>
+          <td class="py-2.5 px-3 text-right font-semibold text-amber-300">Rp ${(a.hubs * hubTarget).toLocaleString('id-ID')}</td>
+          <td class="py-2.5 px-3 text-slate-300 text-xs">Min 25–50 Rb/Brand/Faktur</td>
+          <td class="py-2.5 px-3 text-slate-300 text-xs">30% omset AVG Chingku 2026</td>
+        </tr>
+      `).join('') + `
+        <tr class="bg-amber-400/10 font-bold">
+          <td class="py-2.5 px-3 text-amber-300">TOTAL ALL AREA</td>
+          <td class="py-2.5 px-3 text-center text-white">72 Hub</td>
+          <td class="py-2.5 px-3 text-right text-amber-300">Rp ${monthly.toLocaleString('id-ID')}</td>
+          <td class="py-2.5 px-3 text-slate-200 text-xs">Min 25–50 Rb/Brand/Faktur</td>
+          <td class="py-2.5 px-3 text-slate-200 text-xs">30% omset AVG Chingku 2026</td>
+        </tr>
+      `;
     }
 
     window.addEventListener('DOMContentLoaded', init);
